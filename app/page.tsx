@@ -702,6 +702,12 @@ export default function HomePage() {
               >
                 Schedule Your Tour
               </a>
+              <a
+                href="/services/selling"
+                className="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-blue-900 transition-all"
+              >
+                What&apos;s my Homestead West home worth?
+              </a>
             </div>
             <div className="max-w-xl mx-auto text-left mb-10">
               <LeadForm source="homepage" heading="Tell Dr. Jan what you are looking for" />

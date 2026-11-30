@@ -81,6 +81,15 @@ export function getSiteGraphJsonLd() {
             },
           },
           { '@type': 'City', name: 'Las Vegas', containedInPlace: { '@type': 'State', name: 'Nevada' } },
+          {
+            '@type': 'Place',
+            name: 'Homestead West',
+            containedInPlace: {
+              '@type': 'City',
+              name: 'Las Vegas',
+              containedInPlace: { '@type': 'State', name: 'Nevada' },
+            },
+          },
         ],
         knowsAbout: [
           'New Construction Homes',
