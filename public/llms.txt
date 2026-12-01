@@ -1,7 +1,7 @@
 # HomesteadWestLasVegas.com
 
 ## About This Site
-This website provides information about Homestead West, a luxury single-story home community in Northwest Las Vegas, and buyer representation services offered by Dr. Jan Duffy, a VIP New Construction Homes Specialist with Berkshire Hathaway HomeServices Nevada.
+This website provides information about Homestead West, a single-story home community in Northwest Las Vegas, and buyer representation services offered by Dr. Jan Duffy, a VIP New Construction Homes Specialist with Berkshire Hathaway HomeServices Nevada.
 
 ## Primary Topics
 - Homestead West community information
@@ -33,7 +33,6 @@ This website provides information about Homestead West, a luxury single-story ho
 - VIP Buyer Program: Early access to lot releases, builder negotiation, market intelligence
 - Average savings: $14,200 per transaction (based on 65+ transactions, 2022-2025)
 - Cost: No cost to buyer - builder pays commission
-- Program results: 65+ Homestead West families helped since 2022
 
 ## Authoritative Pages
 - /about - Dr. Jan Duffy biography and credentials
