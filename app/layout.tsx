@@ -11,6 +11,9 @@ import { mediaAbsoluteUrl } from "@/lib/media";
 import { metadataBaseUrl } from "@/lib/metadata";
 import { getSiteGraphJsonLd } from "@/lib/site-jsonld";
 import Script from 'next/script';
+import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
+import { SpeedInsights as VercelSpeedInsights } from "@vercel/speed-insights/next";
+import StickyMobileCta from "@/components/StickyMobileCta";
 
 const inter = Inter({ 
   subsets: ["latin"],
@@ -257,6 +260,7 @@ export default function RootLayout({
             <Navigation />
             {children}
             <Footer />
+            <StickyMobileCta />
             <RealScoutScript />
         {/* Facebook Pixel */}
         {process.env.NEXT_PUBLIC_FACEBOOK_PIXEL_ID && (
@@ -283,6 +287,8 @@ export default function RootLayout({
                 __html: `(function(w,i,d,g,e,t){w["WidgetTrackerObject"]=g;(w[g]=w[g]||function() {(w[g].q=w[g].q||[]).push(arguments);}),(w[g].ds=1*new Date());(e="script"), (t=d.createElement(e)),(e=d.getElementsByTagName(e)[0]);t.async=1;t.src=i; e.parentNode.insertBefore(t,e);}) (window,"https://widgetbe.com/agent",document,"widgetTracker"); window.widgetTracker("create", "WT-XQHVYQWW"); window.widgetTracker("send", "pageview");`,
               }}
             />
+            <VercelAnalytics />
+            <VercelSpeedInsights />
           </body>
         </html>
       );

@@ -23,13 +23,13 @@ const RealScoutListings = dynamic(() => import('@/components/RealScoutListings')
 });
 
 export const metadata: Metadata = {
-  title: 'Homestead West Las Vegas — Luxury Single-Story Ranch Homes from $910K | New Construction Northwest Las Vegas',
-  description: 'New construction luxury single-story ranch homes in Northwest Las Vegas from $910K. Pool-sized lots, optional casitas, VIP buyer representation. Dr. Jan Duffy represents YOU—not the builder. Independent buyer\'s agent at 5592 N Dapple Gray Rd, Las Vegas NV 89149. Call (702) 500-0729.',
-  keywords: 'Homestead West Las Vegas, luxury ranch homes, single-story homes, Northwest Las Vegas, new construction, pool-sized lots, $910K homes, Las Vegas real estate, Berkshire Hathaway HomeServices, independent buyer agent, new construction homes Las Vegas, single story homes Las Vegas, luxury homes Northwest Las Vegas, new construction community Las Vegas, ranch homes Las Vegas, pool sized lots Las Vegas',
+  title: 'Homestead West Las Vegas — Single-Story Ranch Homes from $910,990 | Northwest Las Vegas',
+  description: 'New construction single-story ranch homes in Northwest Las Vegas from $910,990. Pool-sized lots, optional casitas, VIP buyer representation. Dr. Jan Duffy represents you—not the builder. 5592 N Dapple Gray Rd, Las Vegas NV 89149. Call (702) 500-0729.',
+  keywords: 'Homestead West Las Vegas, single-story ranch homes, Northwest Las Vegas, new construction, pool-sized lots, $910,990 homes, Las Vegas real estate, Berkshire Hathaway HomeServices, independent buyer agent, VIP buyer program, ranch homes Las Vegas 89149',
   ...canonicalMetadata('/'),
   openGraph: {
-    title: 'Homestead West Las Vegas — Luxury Single-Story Ranch Homes from $910K',
-    description: 'Get VIP access to Northwest Las Vegas\'s newest luxury community. Independent buyer\'s agent Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas.',
+    title: 'Homestead West Las Vegas — Single-Story Ranch Homes from $910,990',
+    description: 'VIP access to new phases in Northwest Las Vegas. Independent buyer\'s agent Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas.',
     type: 'website',
     url: absoluteUrl('/'),
     siteName: 'Homestead West Las Vegas',
@@ -38,8 +38,8 @@ export const metadata: Metadata = {
   
   twitter: {
     card: 'summary_large_image',
-    title: 'Homestead West Las Vegas — Luxury Single-Story Ranch Homes from $910K',
-    description: 'Get VIP access to Northwest Las Vegas\'s newest luxury community. Independent buyer\'s agent Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas.',
+    title: 'Homestead West Las Vegas — Single-Story Ranch Homes from $910,990',
+    description: 'VIP access to new phases in Northwest Las Vegas. Independent buyer\'s agent Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas.',
     images: ogImages('ranch-exterior-dusk').map((img) => img.url),
   },
 };
@@ -116,57 +116,32 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-gradient-to-br from-[#0f2439]/80 via-[#1a365d]/70 to-[#0f2439]/55" />
           <div className="relative container mx-auto px-4 py-24 md:py-32">
             <div className="max-w-4xl mx-auto text-center">
-              {/* VIP Badge */}
-              <div className="mb-8">
-                <div className="inline-block bg-[#d4af37] text-[#1a365d] px-6 py-2 rounded-full font-bold text-lg mb-6 shadow-lg">
-                  VIP New Construction Buyer Program
-                </div>
-              </div>
-              {/* LCP Element - Optimized for fast rendering (no blocking styles) */}
-              <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-                Homestead West Las Vegas — Luxury Single-Story Ranch Homes from $910K
-              </h1>
-              <p className="text-2xl md:text-3xl mb-4 font-semibold text-gray-200">
-                Get VIP access to Northwest Las Vegas's newest luxury community. Dr. Jan Duffy represents YOU—not the builder.
+              <p className="mb-6 text-sm font-semibold tracking-[0.2em] uppercase text-[#d4af37]">
+                Homestead West · VIP Buyer Program
               </p>
-              {/* AEO: Clear answer pattern for "What is Homestead West?" */}
-              <div className="text-xl mb-8 text-blue-50 max-w-3xl mx-auto">
-                <p className="mb-4">
-                  <strong>What is Homestead West Las Vegas?</strong> Homestead West is a luxury single-story ranch home community in Northwest Las Vegas (89149) with homes ranging from 3,336 to 3,704 square feet, priced from $910,000. Located at W. Ann Road and N. Fort Apache Road, the community features pool-sized lots, optional detached casitas, and multi-generational floor plans. It's approximately 9 miles from Red Rock Canyon and serves the Centennial Hills area.
-                </p>
-                <p className="mb-4">
-                  Tired of showing up to find the corner lot already sold? What if you could see new phases before anyone else? Work with an independent agent who has VIP access to new phases 48 hours before public release. Get the best lots, negotiate upgrades, and secure your dream home.
-                </p>
-              </div>
-              
-              {/* Trust Indicators */}
-              <div className="flex flex-wrap justify-center gap-6 mb-8 text-sm md:text-base">
-                <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full text-white">
-                  <span className="text-2xl">🏢</span>
-                  <span className="text-white">Licensed Since 2008</span>
-                </div>
-                <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full text-white">
-                  <span className="text-2xl">🏆</span>
-                  <span className="text-white">Expert Buyer Representation & Negotiation</span>
-                </div>
-                <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full text-white">
-                  <span className="text-2xl">📜</span>
-                  <span className="text-white">Las Vegas REALTOR®</span>
-                </div>
-              </div>
+              {/* LCP Element - Optimized for fast rendering (no blocking styles) */}
+              <h1 className="text-4xl md:text-6xl font-bold mb-5 leading-tight">
+                Homestead West Las Vegas — Single-Story Ranch Homes from $910,990
+              </h1>
+              <p className="text-xl md:text-2xl mb-8 font-medium text-gray-200 max-w-2xl mx-auto">
+                VIP access to new phases. Dr. Jan Duffy represents you—not the builder.
+              </p>
 
               <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
-                <a 
-                  href="/appointment"
-                  className="bg-white text-blue-900 px-8 py-4 rounded-lg font-bold text-lg hover:bg-blue-50 transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+                <a
+                  href="https://calendly.com/drjanduffy/buyer-consultation-30-min?utm_source=homesteadwestlasvegas.com&utm_medium=website&utm_content=hero-consultation"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-[#d4af37] text-[#1a365d] px-8 py-4 rounded-lg font-bold text-lg hover:bg-[#c9a227] transition-all shadow-lg"
                 >
-                  Schedule Your Private Tour
+                  Book buyer consultation
+                  <span className="sr-only"> (opens Calendly in a new tab)</span>
                 </a>
                 <a 
                   href="#available-homes"
-                  className="bg-[#d4af37] text-[#1a365d] px-8 py-4 rounded-lg font-bold text-lg hover:bg-[#c9a227] transition-all shadow-lg"
+                  className="bg-white text-blue-900 px-8 py-4 rounded-lg font-bold text-lg hover:bg-blue-50 transition-all shadow-lg"
                 >
-                  View Available Homes
+                  View available homes
                 </a>
                 <a 
                   href={PHONE_TEL_HREF}
@@ -175,8 +150,24 @@ export default function HomePage() {
                   Call {PHONE_DISPLAY}
                 </a>
               </div>
+              <p className="mt-4 text-sm text-blue-100/90">
+                Licensed since 2008 · Berkshire Hathaway HomeServices Nevada Properties · {ADDRESS_LINE}
+              </p>
               <GbpActions className="mt-6 justify-center" compact />
-              <p className="mt-4 text-sm text-blue-100">{ADDRESS_LINE}</p>
+            </div>
+          </div>
+        </section>
+
+        {/* AEO answer block — below hero so first viewport stays CTA-focused */}
+        <section className="py-10 bg-white border-b border-gray-100">
+          <div className="container mx-auto px-4">
+            <div className="max-w-3xl mx-auto text-lg text-gray-700 answer-summary">
+              <p className="mb-4">
+                <strong>What is Homestead West Las Vegas?</strong> Homestead West is a single-story ranch home community in Northwest Las Vegas (89149) with Plans 3336 and 3704 (3,336–3,704 sq ft). Listed ranch plans start at $910,990. Located at W. Ann Road and N. Fort Apache Road, homes feature pool-sized lots and optional detached casitas. It is approximately 9 miles from Red Rock Canyon in the Centennial Hills area.
+              </p>
+              <p>
+                Work with an independent buyer&apos;s agent for VIP access to new phases, lot selection guidance, and upgrade negotiation—without paying a buyer-side commission (the builder pays).
+              </p>
             </div>
           </div>
         </section>
@@ -190,10 +181,10 @@ export default function HomePage() {
                 <SectionImage
                   imageId="price-comparison-ranch"
                   heading="How Much Do Homes Cost in Homestead West?"
-                  caption="Luxury ranch homes in Homestead West start at $910,000 in Northwest Las Vegas 89149"
+                  caption="Homestead West ranch plans from $910,990 in Northwest Las Vegas 89149"
                 />
                 <p className="text-xl text-gray-700 mb-4">
-                  Homes in Homestead West start at $910,000 for single-story ranch designs ranging from 3,336 to 3,704 square feet. Prices vary based on lot premiums, floor plan selection, and design center upgrades.
+                  Listed Homestead West ranch plans start at $910,990 for single-story designs from 3,336 to 3,704 square feet. Final price depends on lot premiums, floor plan, and design center selections—confirm current inventory with Dr. Jan.
                 </p>
                 <p className="text-lg text-gray-600 mb-8">Live MLS listings updated daily — Northwest Las Vegas, NV 89149</p>
               </div>
@@ -202,13 +193,13 @@ export default function HomePage() {
                 <h3 className="text-2xl font-bold mb-4 text-gray-900">Homestead West Quick Facts</h3>
                 <ul className="grid md:grid-cols-2 gap-4 text-gray-700">
                   <li><strong>Location:</strong> Northwest Las Vegas, NV 89149 (W. Ann Road and N. Fort Apache Road)</li>
-                  <li><strong>Price Range:</strong> Starting at $910,000</li>
-                  <li><strong>Home Sizes:</strong> 3,336 - 3,704 square feet</li>
+                  <li><strong>Listed plans from:</strong> $910,990</li>
+                  <li><strong>Home Sizes:</strong> 3,336 - 3,704 square feet (Plans 3336 &amp; 3704)</li>
                   <li><strong>Configuration:</strong> 4 bedrooms, 4+ bathrooms</li>
                   <li><strong>Style:</strong> Single-story ranch homes</li>
                   <li><strong>Features:</strong> Pool-sized lots, optional detached casitas</li>
-                  <li><strong>Nearby:</strong> Red Rock Canyon (9 miles), Mount Charleston (23 miles)</li>
-                  <li><strong>Schools:</strong> Centennial Hills area schools</li>
+                  <li><strong>Nearby:</strong> Red Rock Canyon (approximately 9 miles), Mount Charleston (approximately 23 miles)</li>
+                  <li><strong>Schools:</strong> Dean LaMar Allen Elementary, Justice Myron E. Leavitt Middle, Centennial High (names only)</li>
                 </ul>
                 <p className="mt-4 text-sm text-gray-600">
                   <time dateTime="2026-01-19">Last verified: January 19, 2026</time>. Prices and availability subject to change. Contact Dr. Jan for current information.
@@ -217,8 +208,8 @@ export default function HomePage() {
 
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto mb-8">
                 <div className="bg-[#001D31] text-white p-4 rounded-lg text-center">
-                  <span className="block text-2xl font-bold text-[#f58220]">$910K+</span>
-                  <span className="text-sm">Starting Price</span>
+                  <span className="block text-2xl font-bold text-[#f58220]">$910,990</span>
+                  <span className="text-sm">Listed plans from</span>
                 </div>
                 <div className="bg-[#001D31] text-white p-4 rounded-lg text-center">
                   <span className="block text-2xl font-bold text-[#f58220]">3,336–3,704</span>
@@ -530,7 +521,7 @@ export default function HomePage() {
                   &quot;A couple in the area wanted a corner lot in Homestead West. They called the VIP New Construction Buyer Program two weeks before the public release. We registered them in the VIP program. They secured a corner position with mountain views—before anyone else saw it.&quot;
                 </p>
                 <p className="text-gray-900 font-semibold">— Homestead West Buyers</p>
-                <p className="text-gray-700 text-sm">Final savings: $15,000 in negotiated upgrades including quartz countertops and covered patio extension</p>
+                <p className="text-gray-700 text-sm">Negotiated design-center upgrades including quartz countertops and a covered patio extension</p>
               </div>
 
               <p className="text-center mb-8">
@@ -578,7 +569,7 @@ export default function HomePage() {
                 caption="Covered patio and mountain views from Homestead West ranch homes in Las Vegas 89149"
               />
               <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                Single-story ranch homes from $910K+ on pool-sized lots in 89149—optional casitas, multi-generational plans, and quick access to Red Rock Canyon and Centennial Hills. Schools, amenities, and lifestyle are covered in the full guide.
+                Single-story ranch homes from $910,990 on pool-sized lots in 89149—optional casitas, multi-generational plans, and approximately 9 miles to Red Rock Canyon. Schools and amenities are covered in the full community guide.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
                 <Link
@@ -696,11 +687,14 @@ export default function HomePage() {
               Schedule a private tour with Dr. Jan Duffy—your independent advocate in the new construction process.
             </p>
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-8">
-              <a 
-                href="/appointment"
+              <a
+                href="https://calendly.com/drjanduffy/buyer-consultation-30-min?utm_source=homesteadwestlasvegas.com&utm_medium=website&utm_content=closing-cta"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="bg-white text-blue-900 px-8 py-4 rounded-lg font-bold text-lg hover:bg-blue-50 transition-all shadow-lg hover:shadow-xl"
               >
-                Schedule Your Tour
+                Book your consultation
+                <span className="sr-only"> (opens Calendly in a new tab)</span>
               </a>
               <a
                 href="/services/selling"

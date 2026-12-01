@@ -35,6 +35,13 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+/* Room for sticky mobile call/book bar */
+@media (max-width: 767px) {
+  body {
+    padding-bottom: 4.75rem;
+  }
+}
+
 /* ShowingNew Widget Styles */
 #widget-box {
   max-width: 600px;
