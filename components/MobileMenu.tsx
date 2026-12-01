@@ -129,7 +129,7 @@ export function MobileMenu({ isOpen, onClose, sections, standaloneLinks }: Mobil
 
           {/* Calendly link widget */}
           <div className="mx-4 mb-4">
-            <CalendlyLink />
+            <CalendlyLink utmContent="mobile-menu" />
           </div>
 
           {/* Accordion Sections */}

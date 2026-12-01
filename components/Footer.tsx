@@ -73,7 +73,7 @@ export default function Footer() {
             </ul>
             {/* Calendly link widget */}
             <div className="mt-4">
-              <CalendlyLink />
+              <CalendlyLink utmContent="footer" />
             </div>
           </div>
         </div>

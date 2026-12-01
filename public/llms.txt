@@ -12,8 +12,7 @@ This website provides information about Homestead West, a single-story home comm
 
 ## Key Facts
 - Homestead West location: Las Vegas, NV 89149 (W. Ann Road and N. Fort Apache Road)
-- Price range: Starting at $910,000
-- Home sizes: 3,336-3,704 square feet
+- Floor plans on this site: Plan 3336 (3,336 sq ft) and Plan 3704 (3,704 sq ft)
 - Home style: Single-story ranch homes
 - Bedrooms: 4 bedrooms, 4+ bathrooms
 - Lot features: Pool-sized lots, optional detached casitas
@@ -25,13 +24,12 @@ This website provides information about Homestead West, a single-story home comm
 
 ## Community Details
 - Builder: Not specified (independent buyer representation)
-- Nearby attractions: Red Rock Canyon (9 miles), Mount Charleston (23 miles)
-- Schools: Dean LaMar Allen Elementary, Justice Myron E. Leavitt Middle School, Centennial High School
+- Nearby attractions: Red Rock Canyon (approximately 9 miles), Mount Charleston (approximately 23 miles)
+- Schools: Dean LaMar Allen Elementary, Justice Myron E. Leavitt Middle School, Centennial High School (names only; no ratings)
 - Zip code: 89149
 
 ## Services
 - VIP Buyer Program: Early access to lot releases, builder negotiation, market intelligence
-- Average savings: $14,200 per transaction (based on 65+ transactions, 2022-2025)
 - Cost: No cost to buyer - builder pays commission
 
 ## Authoritative Pages
@@ -57,4 +55,4 @@ License: Nevada S.0197614
 - Monday–Sunday: 8:00 AM – 8:00 PM
 
 ## Last Updated
-January 2026
+December 2026

@@ -117,7 +117,7 @@ export default function AppointmentPage() {
               
               <div className="bg-gray-50 p-8 rounded-lg">
                 {/* Calendly inline widget begin */}
-                <div className="calendly-inline-widget" data-url="https://calendly.com/drjanduffy" style={{minWidth:'320px',height:'700px'}}></div>
+                <div className="calendly-inline-widget" data-url="https://calendly.com/drjanduffy/buyer-consultation-30-min?utm_source=homesteadwestlasvegas.com&utm_medium=website&utm_content=appointment-page" style={{minWidth:'320px',height:'700px'}}></div>
                 <Script src="https://assets.calendly.com/assets/external/widget.js" strategy="lazyOnload" />
                 {/* Calendly inline widget end */}
               </div>

@@ -128,7 +128,7 @@ export default function Navigation() {
               </Link>
 
               {/* Calendly link widget - Primary CTA */}
-              <CalendlyLink />
+              <CalendlyLink utmContent="nav" />
             </div>
 
             {/* Mobile Menu Button */}

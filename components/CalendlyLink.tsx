@@ -1,53 +1,49 @@
-'use client';
+'use client'
 
-import { useCallback } from 'react';
+import type { ReactNode } from 'react'
 
-const CALENDLY_URL = 'https://calendly.com/drjanduffy';
-const WIDGET_JS = 'https://assets.calendly.com/assets/external/widget.js';
-const WIDGET_CSS = 'https://assets.calendly.com/assets/external/widget.css';
+type CalendlyEvent = 'buyer-consultation-30-min' | 'listing-consultation'
 
-function loadCalendly(): Promise<void> {
-  const w = typeof window === 'undefined' ? null : (window as Window & { Calendly?: { initPopupWidget: (opts: { url: string }) => void } });
-  if (w?.Calendly) return Promise.resolve();
-
-  return new Promise((resolve) => {
-    const link = document.createElement('link');
-    link.rel = 'stylesheet';
-    link.href = WIDGET_CSS;
-    link.media = 'print';
-    link.onload = () => { link.media = 'all'; };
-    document.head.appendChild(link);
-
-    const script = document.createElement('script');
-    script.src = WIDGET_JS;
-    script.async = true;
-    script.onload = () => resolve();
-    script.onerror = () => resolve();
-    document.body.appendChild(script);
-  });
+type CalendlyLinkProps = {
+  /** Buyer-angle default for this site; use listing-consultation on seller paths. */
+  event?: CalendlyEvent
+  utmContent?: string
+  className?: string
+  children?: ReactNode
 }
 
-export default function CalendlyLink() {
-  const handleClick = useCallback((e: React.MouseEvent<HTMLAnchorElement>) => {
-    e.preventDefault();
-    loadCalendly().then(() => {
-      const w = (window as Window & { Calendly?: { initPopupWidget: (opts: { url: string }) => void } });
-      if (w.Calendly) {
-        w.Calendly.initPopupWidget({ url: CALENDLY_URL });
-      } else {
-        window.open(CALENDLY_URL, '_blank');
-      }
-    });
-    return false;
-  }, []);
+const DOMAIN = 'homesteadwestlasvegas.com'
+
+function buildCalendlyUrl(event: CalendlyEvent, utmContent: string): string {
+  const params = new URLSearchParams({
+    utm_source: DOMAIN,
+    utm_medium: 'website',
+    utm_content: utmContent,
+  })
+  return `https://calendly.com/drjanduffy/${event}?${params.toString()}`
+}
+
+/**
+ * Plain Calendly link (preferred over embeds when CSP may block frames).
+ * Nav / footer / mobile default to the buyer consultation event.
+ */
+export default function CalendlyLink({
+  event = 'buyer-consultation-30-min',
+  utmContent = 'sitewide',
+  className = 'inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors duration-75 will-change-[background-color]',
+  children = 'Have a Question? Talk to a New Construction Homes Specialist',
+}: CalendlyLinkProps) {
+  const href = buildCalendlyUrl(event, utmContent)
 
   return (
     <a
-      href={CALENDLY_URL}
-      onClick={handleClick}
-      className="inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors duration-75 will-change-[background-color]"
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={className}
     >
-      Have a Question? Talk to a New Construction Homes Specialist
+      {children}
+      <span className="sr-only"> (opens Calendly in a new tab)</span>
     </a>
-  );
+  )
 }
