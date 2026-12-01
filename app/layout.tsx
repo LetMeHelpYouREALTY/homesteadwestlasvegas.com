@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Navigation from "../components/Navigation";
 import Footer from "../components/Footer";
@@ -15,12 +15,14 @@ import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 import { SpeedInsights as VercelSpeedInsights } from "@vercel/speed-insights/next";
 import StickyMobileCta from "@/components/StickyMobileCta";
 
-const inter = Inter({ 
-  subsets: ["latin"],
+const inter = localFont({
+  src: "./fonts/inter-latin.woff2",
+  weight: "100 900",
+  style: "normal",
   display: 'swap', // Better font loading performance
   preload: true,
   fallback: ['Arial', 'Helvetica', 'sans-serif'], // Fallback fonts
-  adjustFontFallback: true, // Better fallback rendering
+  adjustFontFallback: 'Arial', // Better fallback rendering
 });
 
 export const metadata: Metadata = {
