@@ -129,9 +129,7 @@ export default function VIPBuyerProgramPage() {
       'VIP buyer representation program providing early lot access, builder coordination, and negotiation support for new construction home purchases in Las Vegas and Henderson.',
     offers: {
       '@type': 'Offer',
-      price: '0',
-      priceCurrency: 'USD',
-      description: 'No cost to buyer - builder pays commission'
+      description: 'Builders typically pay the buyer’s agent commission; the fee is agreed in writing up front.'
     },
   };
 

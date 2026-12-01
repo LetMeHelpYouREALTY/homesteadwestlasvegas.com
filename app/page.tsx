@@ -53,7 +53,7 @@ const homePageFaqs = [
   {
     question: 'Do I have to pay Dr. Jan to represent me?',
     answer:
-      "No. The builder pays the buyer's agent commission. My services cost you nothing.",
+      "Usually not on new construction. Builders typically pay the buyer's agent commission. Your written buyer agreement sets the fee before you tour, and fees are fully negotiable.",
   },
   {
     question: "Can't I just go directly to the builder's sales office?",
@@ -166,7 +166,7 @@ export default function HomePage() {
                 <strong>What is Homestead West Las Vegas?</strong> Homestead West is a single-story ranch home community in Northwest Las Vegas (89149) with Plans 3336 and 3704 (3,336–3,704 sq ft). Listed ranch plans start at $910,990. Located at W. Ann Road and N. Fort Apache Road, homes feature pool-sized lots and optional detached casitas. It is approximately 9 miles from Red Rock Canyon in the Centennial Hills area.
               </p>
               <p>
-                Work with an independent buyer&apos;s agent for VIP access to new phases, lot selection guidance, and upgrade negotiation—without paying a buyer-side commission (the builder pays).
+                Work with an independent buyer&apos;s agent for VIP access to new phases, lot selection guidance, and upgrade negotiation. Builders typically pay the buyer-side commission.
               </p>
             </div>
           </div>
@@ -427,7 +427,7 @@ export default function HomePage() {
                 heading="Do You Need a Buyer's Agent for New Construction?"
               />
               <p className="text-xl text-center mb-8 text-gray-700 font-semibold">
-                While not required, a buyer's agent provides independent representation, negotiation leverage, and early access to lot releases. The builder typically pays the buyer's agent commission, so representation costs the buyer nothing additional.
+                While not required, a buyer's agent provides independent representation, negotiation leverage, and early access to lot releases. Builders typically pay the buyer's agent commission, and your written agreement sets the fee up front.
               </p>
               <h3 className="text-2xl font-bold mb-6 text-gray-900">
                 The Builder's Sales Team Works for the Builder. Who's Working for You?
