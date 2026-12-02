@@ -39,7 +39,7 @@ export default function Plan3704Page() {
 
   const productSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Product',
+    '@type': 'RealEstateListing',
     name: 'Homestead West Plan 3704 - Single-Story Ranch Home',
     description:
       '3,704 sq ft single-story ranch home with 4 bedrooms, 4.5 baths, 3-5 car garage, optional detached casita, and pool-sized lot. Starting at $940,990.',
@@ -49,8 +49,6 @@ export default function Plan3704Page() {
       mediaAbsoluteUrl('covered-patio'),
       mediaAbsoluteUrl('three-car-garage'),
     ],
-    brand: { '@type': 'Brand', name: 'Homestead West' },
-    category: 'Real Estate',
     offers: {
       '@type': 'Offer',
       price: '940990',

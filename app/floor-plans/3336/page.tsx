@@ -39,7 +39,7 @@ export default function Plan3336Page() {
 
   const productSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Product',
+    '@type': 'RealEstateListing',
     name: 'Homestead West Plan 3336 - Single-Story Ranch Home',
     description:
       '3,336 sq ft single-story ranch home with 4-5 bedrooms, 4.5 baths, 3-5 car garage, and pool-sized lot. Starting at $910,990.',
@@ -49,8 +49,6 @@ export default function Plan3336Page() {
       mediaAbsoluteUrl('primary-suite'),
       mediaAbsoluteUrl('three-car-garage'),
     ],
-    brand: { '@type': 'Brand', name: 'Homestead West' },
-    category: 'Real Estate',
     offers: {
       '@type': 'Offer',
       price: '910990',
